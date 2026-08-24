@@ -1,16 +1,14 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**MrAmirkas/MrAmirkas** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+![banner](banner.svg)
 
-Here are some ideas to get you started:
+<br/>
+<br/>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<img src="https://streak-stats.demolab.com?user=MrAmirkas&theme=catppuccin-mocha&hide_border=true&background=0b1021&stroke=313244&ring=cba6f7&fire=f38ba8&currStreakLabel=89b4fa&sideLabels=cdd6f4&dates=6c7086"/>
+
+<br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=MrAmirkas&bg_color=0b1021&color=cdd6f4&line=89b4fa&point=cba6f7&area=true&hide_border=true" width="100%"/>
+
+</div>
