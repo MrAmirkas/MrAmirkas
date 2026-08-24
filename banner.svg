@@ -1,0 +1,98 @@
+<svg width="800" height="210" viewBox="0 0 800 210" xmlns="http://www.w3.org/2000/svg">
+<defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#0a0f25"/>
+        <stop offset="100%" stop-color="#1a2656"/>
+    </linearGradient>
+    
+    <linearGradient id="topLine" x1="0" y1="0" x2="1" y2="0">
+        <stop offset="0%" stop-color="#89b4fa"/>
+        <stop offset="50%" stop-color="#74c7ec"/>
+        <stop offset="100%" stop-color="#89dceb"/>
+    </linearGradient>
+    
+    <linearGradient id="nameGrad" x1="0" y1="0" x2="1" y2="0">
+        <stop offset="0%" stop-color="#89b4fa"/>
+        <stop offset="50%" stop-color="#74c7ec"/>
+        <stop offset="100%" stop-color="#89dceb"/>
+    </linearGradient>
+    
+    <radialGradient id="glowTR" cx="50%" cy="50%" r="50%">
+        <stop offset="0%" stop-color="rgba(137,180,250,0.15)"/>
+        <stop offset="70%" stop-color="transparent"/>
+        <stop offset="100%" stop-color="transparent"/>
+    </radialGradient>
+    
+    <radialGradient id="glowBL" cx="50%" cy="50%" r="50%">
+        <stop offset="0%" stop-color="rgba(203,166,247,0.12)"/>
+        <stop offset="70%" stop-color="transparent"/>
+        <stop offset="100%" stop-color="transparent"/>
+    </radialGradient>
+    
+    <clipPath id="card">
+        <rect width="800" height="210" rx="16"/>
+    </clipPath>
+</defs>
+
+<rect width="800" height="210" rx="16" fill="url(#bg)"/>
+<ellipse cx="730" cy="-20" rx="180" ry="180" fill="url(#glowTR)" clip-path="url(#card)"/>
+<ellipse cx="60" cy="230" rx="160" ry="160" fill="url(#glowBL)" clip-path="url(#card)"/>
+
+<g fill="#ffffff">
+    <circle cx="120" cy="40" r="1">
+        <animate attributeName="opacity" values="0.1; 0.8; 0.1" dur="3s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="680" cy="70" r="1.5">
+        <animate attributeName="opacity" values="0.2; 1; 0.2" dur="4s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="340" cy="30" r="1.2">
+        <animate attributeName="opacity" values="0.1; 0.9; 0.1" dur="2.5s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="50" cy="120" r="1">
+        <animate attributeName="opacity" values="0.3; 1; 0.3" dur="5s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="480" cy="160" r="1.5">
+        <animate attributeName="opacity" values="0.1; 0.7; 0.1" dur="3.5s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="750" cy="140" r="1">
+        <animate attributeName="opacity" values="0; 1; 0" dur="6s" repeatCount="indefinite" />
+    </circle>
+</g>
+
+<g fill="#ffffff" opacity="0.4">
+    <circle cx="200" cy="80" r="0.8"/> 
+    <circle cx="300" cy="150" r="1"/> 
+    <circle cx="420" cy="50" r="0.5"/>
+    <circle cx="600" cy="100" r="1.2"/> 
+    <circle cx="710" cy="30" r="0.8"/> 
+    <circle cx="150" cy="180" r="1"/>
+    <circle cx="250" cy="20" r="1.5"/> 
+    <circle cx="550" cy="180" r="0.8"/> 
+    <circle cx="90" cy="60" r="0.5"/>
+</g>
+
+<g>
+    <line x1="0" y1="0" x2="-20" y2="10" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round">
+        <animateTransform attributeName="transform" type="translate" from="900 -50" to="-50 450" dur="12s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0; 0; 1; 0; 0" keyTimes="0; 0.1; 0.15; 0.3; 1" dur="12s" repeatCount="indefinite" />
+    </line>
+    <line x1="0" y1="0" x2="-15" y2="5" stroke="#cba6f7" stroke-width="1.2" stroke-linecap="round">
+        <animateTransform attributeName="transform" type="translate" from="700 -20" to="-100 250" dur="8s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0; 0; 0.8; 0; 0" keyTimes="0; 0.4; 0.45; 0.6; 1" dur="8s" repeatCount="indefinite" />
+    </line>
+</g>
+
+<rect x="1" y="1" width="798" height="208" rx="15" fill="none" stroke="#313244" stroke-width="2"/>
+<rect x="1" y="1" width="798" height="3" rx="1.5" fill="url(#topLine)" clip-path="url(#card)"/>
+
+<text x="400" y="108" font-family="Segoe UI,Arial,sans-serif" font-size="64" font-weight="800" text-anchor="middle" fill="url(#nameGrad)" letter-spacing="-1">MrAmirka</text>
+
+<rect x="272" y="152" width="70" height="26" rx="13" fill="rgba(166,227,161,0.10)" stroke="#a6e3a1" stroke-width="1.5"/>
+<text x="307" y="169" font-family="Segoe UI,Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="1" text-anchor="middle" fill="#a6e3a1">SHELL</text>
+
+<rect x="354" y="152" width="70" height="26" rx="13" fill="rgba(203,166,247,0.10)" stroke="#cba6f7" stroke-width="1.5"/>
+<text x="389" y="169" font-family="Segoe UI,Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="1" text-anchor="middle" fill="#cba6f7">LINUX</text>
+
+<rect x="436" y="152" width="82" height="26" rx="13" fill="rgba(137,180,250,0.10)" stroke="#89b4fa" stroke-width="1.5"/>
+<text x="477" y="169" font-family="Segoe UI,Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="1" text-anchor="middle" fill="#89b4fa">GENTOO</text>
+</svg>
